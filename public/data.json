@@ -1,0 +1,152 @@
+[
+  {
+    "playerName": "Virat Kohli",
+    "country": "India",
+    "playerType": "Batsman",
+    "rating": 92,
+    "batStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm medium",
+    "price": 1500000,
+    "image": "https://i.ibb.co.com/cGx4xcN/kohli231007.jpg"
+  },
+  {
+    "playerName": "Babar Azam",
+    "country": "Pakistan",
+    "playerType": "Batsman",
+    "rating": 91,
+    "batStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm offbreak",
+    "price": 1400000,
+    "image": "https://i.ibb.co.com/FqHS78qX/babar.png"
+  },
+  {
+    "playerName": "Joe Root",
+    "country": "England",
+    "playerType": "Batsman",
+    "rating": 90,
+    "batStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm offbreak",
+    "price": 1350000,
+    "image": "https://i.ibb.co.com/5grZcX8r/Getty-Images-2188210826.webp"
+  },
+  {
+    "playerName": "Kane Williamson",
+    "country": "New Zealand",
+    "playerType": "Batsman",
+    "rating": 89,
+    "batStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm offbreak",
+    "price": 1300000,
+    "image": "https://i.ibb.co.com/GQ6x178t/kane-williamson-confirmed-for-2026-t20-world-cup-15-09-2025.jpg"
+  },
+  {
+    "playerName": "Ben Stokes",
+    "country": "England",
+    "playerType": "All-Rounder",
+    "rating": 93,
+    "batStyle": "Left-hand bat",
+    "bowlingStyle": "Right-arm fast-medium",
+    "price": 1600000,
+    "image": "https://i.ibb.co.com/gL04WnGm/Ben-Stokes-England-cricket-team-celebrates-Test-match-win-August-2019.webp"
+  },
+  {
+    "playerName": "Shakib Al Hasan",
+    "country": "Bangladesh",
+    "playerType": "All-Rounder",
+    "rating": 91,
+    "batStyle": "Left-hand bat",
+    "bowlingStyle": "Slow left-arm orthodox",
+    "price": 1450000,
+    "image": "https://i.ibb.co.com/HDwfyCfd/Shakib-Al-Hasan.webp"
+  },
+  {
+    "playerName": "Jasprit Bumrah",
+    "country": "India",
+    "playerType": "Bowler",
+    "rating": 94,
+    "batStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm fast",
+    "price": 1650000,
+    "image": "https://i.ibb.co.com/FbDTSmMx/Jasprit-Bumrah.webp"
+  },
+  {
+    "playerName": "Mitchell Starc",
+    "country": "Australia",
+    "playerType": "Bowler",
+    "rating": 90,
+    "batStyle": "Left-hand bat",
+    "bowlingStyle": "Left-arm fast",
+    "price": 1500000,
+    "image": "https://i.ibb.co.com/4wFhkYp7/20250909174088708862-original-min-scaled.jpg"
+  },
+  {
+    "playerName": "David Warner",
+    "country": "Australia",
+    "playerType": "Batsman",
+    "rating": 88,
+    "batStyle": "Left-hand bat",
+    "bowlingStyle": "Right-arm legbreak",
+    "price": 1250000,
+    "image": "https://i.ibb.co.com/YT4F4gP5/skysports-david-warner-cricket-6724186.jpg"
+  },
+  {
+    "playerName": "Rashid Khan",
+    "country": "Afghanistan",
+    "playerType": "Bowler",
+    "rating": 92,
+    "batStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm legbreak googly",
+    "price": 1550000,
+    "image": "https://i.ibb.co.com/WNXcNfbw/rashid-khan.png"
+  },
+  {
+    "playerName": "Steve Smith",
+    "country": "Australia",
+    "playerType": "Batsman",
+    "rating": 91,
+    "batStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm legbreak",
+    "price": 1450000,
+    "image": "https://example.com/images/steve_smith.jpg"
+  },
+  {
+    "playerName": "Rohit Sharma",
+    "country": "India",
+    "playerType": "Batsman",
+    "rating": 90,
+    "batStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm offbreak",
+    "price": 1400000,
+    "image": "https://example.com/images/rohit_sharma.jpg"
+  },
+  {
+    "playerName": "Trent Boult",
+    "country": "New Zealand",
+    "playerType": "Bowler",
+    "rating": 89,
+    "batStyle": "Right-hand bat",
+    "bowlingStyle": "Left-arm fast-medium",
+    "price": 1350000,
+    "image": "https://example.com/images/trent_boult.jpg"
+  },
+  {
+    "playerName": "Jos Buttler",
+    "country": "England",
+    "playerType": "Wicketkeeper-Batsman",
+    "rating": 91,
+    "batStyle": "Right-hand bat",
+    "bowlingStyle": "None",
+    "price": 1500000,
+    "image": "https://example.com/images/jos_buttler.jpg"
+  },
+  {
+    "playerName": "Quinton de Kock",
+    "country": "South Africa",
+    "playerType": "Wicketkeeper-Batsman",
+    "rating": 89,
+    "batStyle": "Left-hand bat",
+    "bowlingStyle": "None",
+    "price": 1400000,
+    "image": "https://example.com/images/quinton_de_kock.jpg"
+  }
+]
