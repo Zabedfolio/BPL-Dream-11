@@ -1,20 +1,28 @@
 import React, { useState } from 'react';
 import { FaUser } from "react-icons/fa";
 import { IoFlag } from "react-icons/io5";
+import { toast } from 'react-toastify';
 
-const Card = ({ player, setCoin, coin }) => {
+const Card = ({ player, setCoin, coin, setSelectedPlayers, selectedPlayers }) => {
+
+    // console.log("setselectedp", setSelectedPlayers)
+    // console.log("setset", selectedPlayers)
 
     const [isSelected, setIsSelected] = useState(false)
 
     const handleChoosePlayer = () => {
         let newCoin = coin - player.price;
+        // console.log("newCoin:", newCoin);
         if (newCoin >= 0) {
             setCoin(coin - player.price);
             setIsSelected(true);
-            alert(`${player.playerName} is selected`);
+            toast(`${player.playerName} is selected`);
+            setSelectedPlayers([...selectedPlayers, player])
         } else {
-            alert("Not enough coin to purchase this player");
+            toast("Not enough coin to purchase this player");
         }
+
+        
     };
 
     return (

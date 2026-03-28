@@ -1,10 +1,18 @@
 import React from 'react';
 
-const SelectedPlayers = () => {
+import { toast } from 'react-toastify';
+import SelectedCard from '../../ui/SelectedCard';
+
+const SelectedPlayers = ({selectedPlayers, setSelectedPlayers, setCoin , coin, player}) => {
+
+    const handleRemove =(player)=>{
+        const filteredPlayers = selectedPlayers.filter(selectedPlayer => selectedPlayer.playerName != player.playerName)
+        setSelectedPlayers(filteredPlayers);
+        setCoin(coin + player.price);
+        toast(`${player.playerName} is removed`);
+    }
     return (
-        <div>
-            selected Players
-        </div>
+        <SelectedCard selectedPlayers={selectedPlayers} handleRemove={handleRemove} player={player}></SelectedCard>
     );
 };
 
